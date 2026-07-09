@@ -1,0 +1,32 @@
+* {
+    text-align: center;
+    text-align: justify;
+    margin: auto;
+}
+
+.container {
+    width: 300px;
+}
+
+ul li {
+    text-align: start;
+    text-align: justify;
+}
+
+img{
+    height: 200px;
+    width: 300px
+}
+
+#mypic {
+    height: 250px;
+    width: 250px;
+    text-align: center;
+    text-align: justify;
+    margin: auto;
+    border-radius: 50%;
+}
+
+#name {
+    text-align: center;
+}
