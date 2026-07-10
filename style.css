@@ -27,12 +27,13 @@ img:hover {
 }
 
 #mypic {
-    height: 250px;
-    width: 250px;
+    height: 200px;
+    width: 200px;
     text-align: center;
     text-align: justify;
     margin: auto;
     border-radius: 50%;
+    
 }
 
 #name {
@@ -51,7 +52,20 @@ h1 li:hover{
 
 }
 
-#mypic:hover {
-    border: 5px solid orange;
+#mypic02{
+    position: absolute;
+    top: -2px;
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    text-align: center;
+    text-align: justify;
+    margin: auto;
+    border: 3px solid black;
+}
+
+
+#mypic02:hover {
+    opacity: 0;
     background-image: url(mypic1.jpg);
 }
