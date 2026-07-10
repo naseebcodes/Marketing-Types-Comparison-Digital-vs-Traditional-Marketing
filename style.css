@@ -18,6 +18,14 @@ img{
     width: 300px
 }
 
+img:hover {
+    height: 300px;
+    width: 400px;
+    border: 3px solid red;
+    margin: auto;
+    align-items: center;
+}
+
 #mypic {
     height: 250px;
     width: 250px;
@@ -29,4 +37,21 @@ img{
 
 #name {
     text-align: center;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+#name:hover {
+    color: brown;
+}
+
+h1 li:hover{
+    /* text-decoration: underline crimson; */
+    color: blue;
+
+}
+
+#mypic:hover {
+    border: 5px solid orange;
+    background-image: url(mypic1.jpg);
 }
